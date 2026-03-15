@@ -25,13 +25,9 @@ This repository contains a full-stack implementation of a Connect 4 bot powered 
 
 The backend is designed to run on an **AWS Lightsail** instance to provide consistent uptime and access to high-performance libraries.
 
-* 
-**Logic (`server.py`)**: This script manages the Anvil Uplink connection. It contains the architecture definitions for the `Connect4CNN` and `Connect4Transformer` classes and handles board encoding to convert 6x7 grids into tensors.
-
-
-* 
-**Containerization (`Dockerfile`, `docker-compose.yml`)**: These files allow the backend to run in an isolated environment on any machine, ensuring that complex dependencies like `torch` are managed correctly.
-
+* **Logic (`server.py`)**: This script manages the Anvil Uplink connection. It contains the architecture definitions for the `Connect4CNN` and `Connect4Transformer` classes and handles board encoding to convert 6x7 grids into tensors.
+ 
+* **Containerization (`Dockerfile`, `docker-compose.yml`)**: These files allow the backend to run in an isolated environment on any machine, ensuring that complex dependencies like `torch` are managed correctly.
 
 * **Dependencies (`requirements.txt`)**: Lists all necessary packages, including `torch`, `numpy`, and `anvil-uplink`.
 * **Proof of Deployment (`Backend.jpg`)**: A required screenshot demonstrating the Docker container successfully connected to the Anvil Uplink on the AWS server.
@@ -41,14 +37,8 @@ The backend is designed to run on an **AWS Lightsail** instance to provide consi
 The frontend is an interactive "blog-style" web application built using **Anvil**.
 
 * **Styling (`theme.css`)**: Implements a custom **Material Design 3** aesthetic. It features a teal vignette background, "glassmorphism" cards with backdrop filters, and responsive layouts for mobile and desktop.
-* 
-**Security**: The app requires a secure login for authorized users before accessing the game or training data.
-
-
-* 
-**Interactivity**: Users can choose to play against either the CNN or the Transformer bot and view a detailed analysis of the training process.
-
-
+* **Security**: The app requires a secure login for authorized users before accessing the game or training data.
+* **Interactivity**: Users can choose to play against either the CNN or the Transformer bot and view a detailed analysis of the training process.
 
 ---
 
@@ -59,7 +49,6 @@ The frontend is an interactive "blog-style" web application built using **Anvil*
 sudo docker compose up -d
 
 ```
-
 
 2. **Models**: Ensure your `connect4_cnn.pt` and `connect4_transformer.pt` files are placed in `backend/models/`. (Note: These are excluded from the repository to save space; ensure they are uploaded to your AWS instance via SFTP) .
 
