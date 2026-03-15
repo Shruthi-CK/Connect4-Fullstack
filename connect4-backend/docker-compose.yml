@@ -1,0 +1,8 @@
+services:
+  anvil-uplink:
+    restart: always
+    container_name: anvil-uplink
+    build: .
+    volumes:
+      - .:/app
+    working_dir: /app
